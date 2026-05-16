@@ -1,0 +1,25 @@
+{
+  "name": "hub-de-leitura-api-teste-sb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssbezerra45/hub-de-leitura-api-teste-sb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ssbezerra45/hub-de-leitura-api-teste-sb/issues"
+  },
+  "homepage": "https://github.com/ssbezerra45/hub-de-leitura-api-teste-sb#readme",
+  "dependencies": {
+    "cypress": "^15.15.0",
+    "cypress-plugin-api": "^2.11.2"
+  }
+}
